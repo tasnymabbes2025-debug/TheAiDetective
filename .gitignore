@@ -1,0 +1,9 @@
+# Build files
+build/
+*.o
+*.d
+
+# Executables
+*.exe
+suspicion_console
+suspicion_tests
